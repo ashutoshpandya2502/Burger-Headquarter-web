@@ -1,0 +1,14 @@
+{
+  "name": "burger-cafe-website",
+  "version": "1.0.0",
+  "description": "A modern burger headquarter website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx http-server . -p 3000 -o"
+  },
+  "keywords": ["burger", "cafe", "website"],
+  "author": "",
+  "license": "MIT"
+}
+
